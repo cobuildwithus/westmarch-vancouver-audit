@@ -1,0 +1,12 @@
+{
+  "slug": "vancouver-audit",
+  "nodeId": "vancouver-audit",
+  "title": "Vancouver spending audit",
+  "shortLabel": "Vancouver audit",
+  "question": "Where does Vancouver's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-vancouver-audit",
+  "benchmarkToolsSha": null
+}
